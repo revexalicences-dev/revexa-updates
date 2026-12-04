@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
-  "download_url": "https://github.com/revexalicences-dev/revexa-updates/releases/download/v1.0.2/Revexa_Setup_1.0.2.exe",
-  "sha256": "ec25281b9468d935d6b2b5a27495d3e64926328e03e2bf03914aacd807da96ec",
-  "changelog": "Test final des mises à jour automatiques.",
-  "signature": "OnZs0K3rYHD4Kqhh1+WGpKenNsHXpsX3iR2IUzyVVn15QrGul+fPunm47KvVkMSmv43/hP5c0y6kifZYiUk+AQ=="
+  "version": "1.0.4",
+  "download_url": "https://github.com/revexalicences-dev/revexa-updates/releases/download/v1.0.4/Revexa_Setup_1.0.4.exe",
+  "sha256": "2e16db8692757d6f55333742acc9700dd3738881b2fecfa2a77ef89f4039ebba",
+  "changelog": "Correction du redémarrage automatique après mise à jour.",
+  "signature": "Wt0wBJdLdVVVSlA53ztPunkzp6Ywk5uPPOc6OZ4QYFTCH0tRkcnodXlO07YOJLeUFtYssBX5znXRYqlaBP2MBg=="
 }
