@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "download_url": "",
-  "sha256": "",
-  "changelog": "Première version de Revexa.",
-  "signature": "IzJ4oBchQN6sd29W0eKHRgRx3VG+GIj71IXY3SmvogMFdC4ZXhkXVAqKxj3XyU4bsveZNsMozEf1rYzLWCMPBA=="
+  "version": "1.0.1",
+  "download_url": "https://github.com/revexalicences-dev/revexa-updates/releases/download/v1.0.1/Revexa_Setup_1.0.1.exe",
+  "sha256": "db559e9bb78e2b718ff22ffaa899299ccf493c4be646be4c7b8e118f9c0c70db",
+  "changelog": "Test du système de mises à jour automatiques.",
+  "signature": "KqJyuLIQvpbNryiqsSofXFMZJjGriN3t+ZaoIoxXq3EBmQxwWwCPmPHlCA3g4i5FU3Z/u6z04gnegL32uyfPCA=="
 }
